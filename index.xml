@@ -303,7 +303,7 @@ on investment accounts is now live!&lt;/em&gt;&lt;/p&gt;
 &lt;blockquote class="border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6"&gt;
 &lt;p&gt;In WARLOCK, you take on the role of Kaatri, a veteran warrior, in a new third-person action-adventure set in a dark fantasy open world inspired by Dungeons &amp;amp; Dragons. Make a pact to wield forbidden magic to overcome a wide range of challenges. In exploration, every spell is a key that unlocks mysteries in a beautiful yet unsettling world. When facing enemies, magic and melee combine for a combat experience that is both tactical and visceral.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Follow us on social media &lt;code&gt;@warlockthegame&lt;/code&gt; to receive updates!&lt;/p&gt;</description></item><item><title>Fundraising for my son</title><link>https://eson-dev.github.io/blog/support-raphael/</link><pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/support-raphael/</guid><description>&lt;p&gt;My 2-year old son was recently diagnosed with Autism Spectrum Disorder (ASD).&lt;/p&gt;
+&lt;p&gt;Follow us on social media &lt;code&gt;@warlockthegame&lt;/code&gt; to receive updates!&lt;/p&gt;</description></item><item><title>Fundraising for my son</title><link>https://eson-dev.github.io/blog/support-raphael/</link><pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/support-raphael/</guid><description>&lt;p&gt;My 2-year old son was diagnosed with Autism Spectrum Disorder (ASD) Level 3.&lt;/p&gt;
 &lt;p&gt;My wife and I have created a
 to support his journey with autism:&lt;/p&gt;
 &lt;div class="gfm-embed" data-url="https://www.gofundme.com/f/raphael-autism/widget/large?sharesheet=undefined&amp;attribution_id=sl:85b9c450-89d2-45d9-b2e4-d6a920690715"&gt;&lt;/div&gt;
@@ -321,15 +321,16 @@ Even just sharing this with your friends and family would mean a lot to us. &amp
 &lt;video autoplay loop &gt;
 &lt;source src="https://eson-dev.github.io/blog/invoke-job/invoke-eson-intro.mp4" type="video/mp4"&gt;
 &lt;/video&gt;
-&lt;p&gt;Hopefully in the near future we&amp;rsquo;ll unveil the game we&amp;rsquo;re working on. Stay tuned!&lt;/p&gt;</description></item><item><title>Fairgame$</title><link>https://eson-dev.github.io/projects/fairgames/</link><pubDate>Wed, 24 May 2023 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/projects/fairgames/</guid><description>&lt;p&gt;Fairgame$ is a competitive multiplayer heist game coming to PS5 and PC.
+&lt;p&gt;Hopefully in the near future we&amp;rsquo;ll unveil the game we&amp;rsquo;re working on. Stay tuned!&lt;/p&gt;</description></item><item><title>Fairgame$</title><link>https://eson-dev.github.io/projects/fairgames/</link><pubDate>Wed, 24 May 2023 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/projects/fairgames/</guid><description>&lt;p&gt;&lt;em&gt;Note: I worked on this game during my time with Haven Interactive studios (2021-2024).&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;UPDATE 2026-11-10: Sony has cancelled the project.&lt;/em&gt; 🪦&lt;/p&gt;
+&lt;p&gt;Fairgame$ is a competitive multiplayer heist game coming to PS5 and PC.
 The game was revealed during State of Play on May 24th, 2023.
 Here is the CGI trailer:&lt;/p&gt;
 &lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
 &lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/l1Jp4K02L1I?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
 &lt;/div&gt;
 &lt;p&gt;Read the reveal
-to find out more.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Note: I worked on this game during my time with Haven Interactive studios (2021-2024).&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Starting a New Job at Haven Studios</title><link>https://eson-dev.github.io/blog/haven-job/</link><pubDate>Thu, 02 Dec 2021 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/haven-job/</guid><description>&lt;p&gt;I have officially joined
+to find out more.&lt;/p&gt;</description></item><item><title>Starting a New Job at Haven Studios</title><link>https://eson-dev.github.io/blog/haven-job/</link><pubDate>Thu, 02 Dec 2021 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/haven-job/</guid><description>&lt;p&gt;I have officially joined
 in November 2021 as a senior online software engineer.&lt;/p&gt;
 &lt;p&gt;Haven was founded in March 2021 as an independent studio working on an unannounced new IP for PlayStation. You can read about
 .&lt;/p&gt;
@@ -600,7 +601,10 @@ loading="lazy" data-zoomable /&gt;&lt;/div&gt;
 &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;</description></item><item><title>For Honor</title><link>https://eson-dev.github.io/projects/for-honor/</link><pubDate>Thu, 20 Feb 2020 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/projects/for-honor/</guid><description>&lt;p&gt;Together with a small team in Ubisoft Singapore, we developed the end-to-end solution
 for the in-game shop of For Honor, from the game client shop UI to the back-office tool
-to manage the offers and layouts.&lt;/p&gt;</description></item><item><title>Ghost Recon Phantoms</title><link>https://eson-dev.github.io/projects/ghost-recon-phantoms/</link><pubDate>Thu, 20 Feb 2020 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/projects/ghost-recon-phantoms/</guid><description>&lt;p&gt;Ghost Recon Phantoms was Ubisoft Singapore&amp;rsquo;s first online game project.&lt;/p&gt;</description></item><item><title>Why and How I Built This Website</title><link>https://eson-dev.github.io/blog/this-site/</link><pubDate>Thu, 20 Feb 2020 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/this-site/</guid><description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;Update 2026-01-25&lt;/strong&gt;: This was originally written in February 2020.
+to manage the offers and layouts.&lt;/p&gt;</description></item><item><title>Ghost Recon Phantoms</title><link>https://eson-dev.github.io/projects/ghost-recon-phantoms/</link><pubDate>Thu, 20 Feb 2020 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/projects/ghost-recon-phantoms/</guid><description>&lt;p&gt;Ghost Recon Phantoms was Ubisoft Singapore&amp;rsquo;s first online game project.&lt;/p&gt;
+&lt;p&gt;I started as a build engineer with the platform team, and then transitioned
+into the role of developing online services and tools.&lt;/p&gt;
+&lt;p&gt;Sadly, the game was shut down in December 2016. 🪦&lt;/p&gt;</description></item><item><title>Why and How I Built This Website</title><link>https://eson-dev.github.io/blog/this-site/</link><pubDate>Thu, 20 Feb 2020 00:00:00 +0000</pubDate><guid>https://eson-dev.github.io/blog/this-site/</guid><description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;Update 2026-01-25&lt;/strong&gt;: This was originally written in February 2020.
 As of January 2026, Academic theme for Hugo is no longer available.
 This website has since been rebuilt with
 .&lt;/em&gt;&lt;/p&gt;
